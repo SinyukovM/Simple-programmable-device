@@ -1,0 +1,15 @@
+*.vcd
+*.vvp
+*.out
+*.log
+simv
+work/
+*.o
+*.vpi
+*.so
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+__pycache__/
+build/
